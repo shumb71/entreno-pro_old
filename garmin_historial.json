@@ -4491,7 +4491,17 @@
       "minutos_activos": 0,
       "fc_reposo": 54,
       "estres_medio": 51
+    },
+    "2026-12-09": {
+      "fecha": "2026-12-09",
+      "pasos": null,
+      "calorias_dia": 215.0,
+      "calorias_activas": 0.0,
+      "distancia_km": 0.0,
+      "minutos_activos": 0,
+      "fc_reposo": 52,
+      "estres_medio": 60
     }
   },
-  "actualizado": "2026-12-08"
+  "actualizado": "2026-12-09"
 }
