@@ -4660,7 +4660,17 @@
       "sueno_ligero_min": 238,
       "sueno_rem_min": 66,
       "sueno_puntuacion": 80
+    },
+    "2026-12-19": {
+      "fecha": "2026-12-19",
+      "pasos": 6,
+      "calorias_dia": 103.0,
+      "calorias_activas": 0.0,
+      "distancia_km": 0.01,
+      "minutos_activos": 0,
+      "fc_reposo": 57,
+      "estres_medio": 26
     }
   },
-  "actualizado": "2026-12-18"
+  "actualizado": "2026-12-19"
 }
