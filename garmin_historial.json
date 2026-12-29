@@ -4768,13 +4768,23 @@
     },
     "2026-12-29": {
       "fecha": "2026-12-29",
-      "pasos": null,
-      "calorias_dia": null,
-      "calorias_activas": null,
-      "distancia_km": 0.0,
-      "minutos_activos": null,
+      "pasos": 155,
+      "calorias_dia": 1124.0,
+      "calorias_activas": 5.0,
+      "distancia_km": 0.13,
+      "minutos_activos": 0,
       "fc_reposo": null,
-      "estres_medio": null
+      "estres_medio": 20,
+      "actividades": [
+        {
+          "nombre": "Ojén - Series cuesta, semanas 1-2",
+          "tipo": "trail_running",
+          "duracion_min": 58,
+          "calorias": 508.0,
+          "fc_media": 132.0,
+          "fc_max": 173.0
+        }
+      ]
     }
   },
   "actualizado": "2026-12-29"
